@@ -52,6 +52,8 @@ ___________________
 
 ***
 
+# 5. Create functional development environment + GitHub account ready
+
 ### Download & install: [Visual Studio Code](https://code.visualstudio.com/)
 
 ### Download & install: [Git](https://git-scm.com/downloads)
@@ -64,8 +66,8 @@ Configure your name & email (important for commits):
 
 
 
-
-
-
+***
 
 [RoadMap:](https://youtu.be/6GQRb4fGvtk)
+
+***
