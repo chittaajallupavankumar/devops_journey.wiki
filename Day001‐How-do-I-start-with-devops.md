@@ -11,13 +11,12 @@
 ***
 
 # 2. Why DevOps Exists?
-Breaking Silos Between Development & Operations
+### Breaking Silos Between Development & Operations
 Traditionally, software teams were divided into silos:
 * Development (Dev): Focused on writing code quickly, innovating new features.
 * Operations (Ops): Focused on stability, keeping systems running without changes that could cause outages.
 
 ### This created conflict:
-
 * Dev wanted frequent releases → Ops saw them as risky.
 * "Over-the-wall" handoffs: Dev throws code to Ops, leading to delays, blame, and slow delivery.
 
@@ -28,8 +27,8 @@ Traditionally, software teams were divided into silos:
 
 <img width="1468" height="736" alt="image" src="https://github.com/user-attachments/assets/d6079394-b688-489b-93fc-487c3902b6ee" />
 
-* WMS support experience?  am already on the "Ops" side – troubleshooting, maintaining stability. 
-* DevOps will empower to influence the full lifecycle, reducing those painful handoff issues you've likely seen.
+> * WMS support experience?  am already on the "Ops" side – troubleshooting, maintaining stability. 
+> * DevOps will empower to influence the full lifecycle, reducing those painful handoff issues.
 
 ***
 # 3. CALMS Framework
