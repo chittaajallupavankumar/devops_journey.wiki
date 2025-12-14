@@ -34,7 +34,9 @@ Traditionally, software teams were divided into silos:
 # 3. CALMS Framework
 ___________________
 
-### CALMS is a popular model to assess and guide DevOps adoption. It stands for:
+### CALMS is a popular model to assess and guide DevOps adoption. 
+
+It stands for:
 1. **Culture**: Shift to collaboration, blameless post-mortems, and shared ownership. No more finger-pointing!
 1. **Automation**: Automate repetitive tasks (testing, deployments) to reduce errors and speed up processes.
 1. **Lean**: Eliminate waste, focus on value delivery (like Agile principles applied end-to-end).
