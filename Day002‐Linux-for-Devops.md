@@ -10,7 +10,7 @@
 
 ***
 
-# Day 2: Linux Basics Notes
+#  2. Linux Basics Notes
 
 ## Why Learn Linux for DevOps?
 - 90%+ of cloud servers, containers (Docker), orchestration (Kubernetes) run on Linux.
@@ -51,3 +51,22 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 | man        | Manual for commands                 | man ls                  |               |
 
 Hidden files start with . (e.g., .bashrc).
+
+# 3. commands
+
+* `pwd`                   # See where you are
+* `ls -la`                # List all detailed
+* `cd /`                  # Go to root
+* `ls`                    # List root contents
+* `cd ~`                  # Go home
+* `mkdir devops-practice` #Create a directory named devops-practice
+* cd devops-practice
+* touch testfile.txt
+* echo "Hello DevOps!" > testfile.txt
+* cat testfile.txt     # View content
+* cp testfile.txt backup.txt
+* mv backup.txt renamed.txt
+* ls -l
+* rm renamed.txt
+* cd ..
+* rmdir devops-practice  # Only if empty (use rm -r if not)
