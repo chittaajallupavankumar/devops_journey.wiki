@@ -57,25 +57,26 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 | echo       | Print text                          | echo "Hello" > file.txt |               |
 | man        | Manual for commands                 | man ls                  |               |
 
-### Hidden files start with . (e.g., .bashrc).
+### Hidden files start with dot(.) (e.g., .bashrc).
 
 [linux-commands-cheat-sheet-pdf.pdf](https://github.com/user-attachments/files/24155965/linux-commands-cheat-sheet-pdf.pdf)
 
 # 3. commands
+* `pwd`                        # Print current working directory
+* `ls -la`                     # List all files (including hidden) with details
+* `cd /`                       # Change directory to root
+* `ls`                         # List contents of current directory
+* `cd ~`                       # Change directory to home
+* `mkdir devops-practice`      # Create directory named devops-practice
+* `cd devops-practice`         # Change directory to devops-practice
+* `touch testfile.txt`         # Create an empty file named testfile.txt
+* `echo "Hello DevOps!" > testfile.txt`   # Write "Hello DevOps!" to testfile.txt (overwrite if exists)
+* `cat testfile.txt`           # Display contents of testfile.txt
+* `cp testfile.txt backup.txt` # Copy testfile.txt to backup.txt
+* `mv backup.txt renamed.txt`  # Rename backup.txt to renamed.txt
+* `ls -l`                      # List files in long format
+* `rm renamed.txt`             # Delete the file renamed.txt
+* `cd ..`                      # Change to parent directory
+* `rmdir devops-practice`      # Remove devops-practice directory (only if empty)
+* `rm -r devops-practice`      # Remove directory and its contents recursively (use with caution)
 
-* `pwd`                   # See where you are
-* `ls -la`                # List all detailed
-* `cd /`                  # Go to root
-* `ls`                    # List root contents
-* `cd ~`                  # Go home
-* `mkdir devops-practice` #Create a directory named devops-practice
-* cd devops-practice
-* touch testfile.txt
-* echo "Hello DevOps!" > testfile.txt
-* cat testfile.txt     # View content
-* cp testfile.txt backup.txt
-* mv backup.txt renamed.txt
-* ls -l
-* rm renamed.txt
-* cd ..
-* rmdir devops-practice  # Only if empty (use rm -r if not)
