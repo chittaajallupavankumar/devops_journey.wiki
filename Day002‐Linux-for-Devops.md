@@ -50,7 +50,9 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 | echo       | Print text                          | echo "Hello" > file.txt |               |
 | man        | Manual for commands                 | man ls                  |               |
 
-Hidden files start with . (e.g., .bashrc).
+### Hidden files start with . (e.g., .bashrc).
+
+[linux-commands-cheat-sheet-pdf.pdf](https://github.com/user-attachments/files/24155965/linux-commands-cheat-sheet-pdf.pdf)
 
 # 3. commands
 
