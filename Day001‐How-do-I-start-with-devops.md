@@ -55,16 +55,20 @@ It stands for:
 
 # 5. Create functional development environment + GitHub account ready
 
-> Download & install: [Visual Studio Code](https://code.visualstudio.com/)
+|                Download & Install                   |
+|-----------------------------------------------------|
+|[Visual Studio Code](https://code.visualstudio.com/) |
+|[Git](https://git-scm.com/downloads)                 |
 
-> Download & install: [Git](https://git-scm.com/downloads)
 
-Know Git Version using : `git --version`
 
-Configure your name & email (important for commits):
-1. `git config --global user.name "Pavan Kumar"`
-1. `git config --global user.email "your-email@example.com"`
-1. `git clone https://github.com/chittaajallupavankumar/devops_journey.git`
+|**Git Configuration**                                                     | Preview |
+|--------------------------------------------------------------------------|---------|       
+| `git --version`                                                          |<img width="315" height="56" alt="image" src="https://github.com/user-attachments/assets/e35afc55-36bc-4179-a471-3ca80123126d" />|
+| `git config --global user.name "Pavan Kumar"`                            |<img width="450" height="44" alt="image" src="https://github.com/user-attachments/assets/d2224fc7-4438-4446-8c50-55b36b5cab4e" />|
+| `git config --global user.email "your-email@example.com"`                |<img width="635" height="44" alt="image" src="https://github.com/user-attachments/assets/1e44832f-2181-484f-83f3-c96411802cac" />|
+| `git clone https://github.com/chittaajallupavankumar/devops_journey.git` |<img width="657" height="44" alt="image" src="https://github.com/user-attachments/assets/0c799525-3ef7-4333-bde2-c80a3631718c" />|
+
 
 ***
 
