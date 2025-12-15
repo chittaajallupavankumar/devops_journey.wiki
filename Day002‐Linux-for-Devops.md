@@ -80,3 +80,6 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 * `rmdir devops-practice`      # Remove devops-practice directory (only if empty)
 * `rm -r devops-practice`      # Remove directory and its contents recursively (use with caution)
 
+# 4. Basic Shell script 
+
+<img width="720" height="800" alt="image" src="https://github.com/user-attachments/assets/f98a06d3-28d8-4f70-8298-554242ebc7c6" />
