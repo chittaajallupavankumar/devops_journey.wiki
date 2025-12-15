@@ -34,6 +34,13 @@ Key Directories:
 
 Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 
+<img width="1817" height="1001" alt="image" src="https://github.com/user-attachments/assets/2fb4308a-a44a-4b7a-a060-32280b6e1905" />
+
+<img width="728" height="590" alt="image" src="https://github.com/user-attachments/assets/21d05ef7-7323-496e-87f6-5db22dac9cb8" />
+
+<img width="1000" height="647" alt="image" src="https://github.com/user-attachments/assets/4a9f7d01-0e7c-4f3b-b2e4-62f2340da075" />
+
+
 ## Basic Linux Commands Cheat Sheet
 | Command     | Description                          | Example                  | Options/Notes |
 |-------------|--------------------------------------|--------------------------|---------------|
