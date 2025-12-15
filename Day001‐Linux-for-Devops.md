@@ -1,0 +1,53 @@
+#  1. Affirmation of the Day: 
+
+**Every command I learn today brings me closer to expert-level DevOps mastery.**
+
+***
+
+* Keep laptop charged and ready.
+* Have a notebook or digital note app open for jotting down key points.
+* Ensure good internet connection.
+
+***
+
+# Day 2: Linux Basics Notes
+
+## Why Learn Linux for DevOps?
+- 90%+ of cloud servers, containers (Docker), orchestration (Kubernetes) run on Linux.
+- Commands are essential for scripting, automation, troubleshooting.
+
+## Linux File System Structure (Hierarchy)
+Everything starts from root `/`. It's a tree-like structure (invert of Windows C:\).
+
+Key Directories:
+- `/` : Root directory (top-level).
+- `/bin` : Essential binaries/commands (ls, cd, etc.).
+- `/etc` : Configuration files (system settings).
+- `/home` : User home directories (e.g., /home/pavan).
+- `/var` : Variable data (logs, temporary files – /var/log).
+- `/usr` : User programs and data (installed software).
+- `/tmp` : Temporary files (cleared on reboot).
+- `/opt` : Optional/add-on software.
+- `/dev` : Device files (hard drives, etc.).
+- `/proc` : Virtual filesystem for process info.
+- `/boot` : Bootloader files (kernel, etc. – don't touch!).
+
+Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
+
+## Basic Linux Commands Cheat Sheet
+| Command     | Description                          | Example                  | Options/Notes |
+|-------------|--------------------------------------|--------------------------|---------------|
+| pwd        | Print Working Directory             | pwd                     | Shows current path |
+| ls         | List files/directories              | ls -l (detailed), ls -a (hidden) | ls -la (both) |
+| cd         | Change Directory                    | cd /home, cd .. (up), cd ~ (home) | cd (go home) |
+| mkdir      | Make Directory                      | mkdir newfolder         | mkdir -p /path/to/nested |
+| rmdir      | Remove empty Directory              | rmdir folder            | Use rm -r for non-empty |
+| touch      | Create empty file / update timestamp| touch file.txt          |               |
+| cp         | Copy files/directories              | cp file.txt newfile.txt | cp -r folder newfolder |
+| mv         | Move/Rename                         | mv file.txt /path/      |               |
+| rm         | Remove files/directories            | rm file.txt, rm -r folder | -f to force |
+| cat        | View file content                   | cat file.txt            |               |
+| echo       | Print text                          | echo "Hello" > file.txt |               |
+| man        | Manual for commands                 | man ls                  |               |
+
+Hidden files start with . (e.g., .bashrc).
