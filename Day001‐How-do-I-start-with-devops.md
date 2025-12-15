@@ -32,7 +32,7 @@ Traditionally, software teams were divided into silos:
 
 ***
 # 3. CALMS Framework
-___________________
+_____________________
 
 ### CALMS is a popular model to assess and guide DevOps adoption. 
 
@@ -65,6 +65,7 @@ Configure your name & email (important for commits):
 1. `git config --global user.name "Pavan Kumar"`
 1. `git config --global user.email "your-email@example.com"`
 1. `git clone https://github.com/chittaajallupavankumar/devops_journey.git`
+1. `git clone https://github.com/chittaajallupavankumar/devops_journey.wiki.git`
 
 ***
 
