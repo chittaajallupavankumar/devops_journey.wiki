@@ -59,9 +59,7 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 
 ### Hidden files start with dot(.) (e.g., .bashrc).
 
-[linux-commands-cheat-sheet-pdf.pdf](https://github.com/user-attachments/files/24155965/linux-commands-cheat-sheet-pdf.pdf)
-
-# 3. commands
+# 3. Linux Commands
 * `pwd`                        # Print current working directory
 * `ls -la`                     # List all files (including hidden) with details
 * `cd /`                       # Change directory to root
@@ -80,6 +78,9 @@ Command to view structure: `tree -L 2 /` (if tree installed) or `ls -l /`.
 * `rmdir devops-practice`      # Remove devops-practice directory (only if empty)
 * `rm -r devops-practice`      # Remove directory and its contents recursively (use with caution)
 
-# 4. Basic Shell script 
+# 4. Reference for Linux commands:
+[linux-commands-cheat-sheet-pdf.pdf](https://github.com/user-attachments/files/24155965/linux-commands-cheat-sheet-pdf.pdf)
+
+# 5. Basic Shell script 
 
 <img width="720" height="800" alt="image" src="https://github.com/user-attachments/assets/f98a06d3-28d8-4f70-8298-554242ebc7c6" />
