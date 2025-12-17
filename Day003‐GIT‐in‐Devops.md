@@ -47,3 +47,29 @@
 - Commit often, small logical changes.
 - Write clear commit messages (imperative mood: "Add X", "Fix Y").
 - Never commit sensitive data (use .gitignore).
+
+
+# 4. Clone an external repo, create a branch, make changes, commit, and push to your own fork.
+
+* `cd ~/git-practice                  # or any folder`
+* `git clone https://github.com/jwasham/coding-interview-university.git`
+* `cd coding-interview-university`
+* `ls                                 # see contents`
+* `git checkout -b pavan-git-practice-001  #Create and switch to a new branch`
+ 
+<!-- Pavan Kumar's practice on Dec 16, 2025 -->
+- Practicing Git branching and commits for DevOps journey. ## ADD Lines at end of the README.md file and Save the file.
+
+#Stage and commit
+* `git status                         # see changes`
+* `git add README.md`
+* `git status                         # should show staged`
+* `git commit -m "Add practice note from Pavan Kumar - Day 3 Git exercise"`
+
+# 5.Final Push & Cleanup
+git switch main
+git add .
+git commit -m "Day 3: Complete Git intro and practice"
+git push origin main
+
+
